@@ -11,10 +11,10 @@ There are also dependency injection registration functions that will register th
 In the future, we may support more advanced funtionality, like command pipelines to reduce duplicative code. Is that a feature that you require in your projects? Please leave a comment, and we may add that work to our backlog sooner.
 
 ## Installation
-This library is a NuGet package so it is easy to add to your project. To install the package into your solution, you can use the NuGet Package Manager. In PM, please use the following command:
+This library is a NuGet package so it is easy to add to your project. To install the package into your solution, you can use the NuGet Package Manager. In PM, please use the following command. Version 1.0.8 is planned for the upcoming release and is not yet published; install 1.0.7 until then:
 
 ```cmd
-PM > Install-Package D20Tek.Mediator -Version 1.0.7
+PM > Install-Package D20Tek.Mediator -Version 1.0.8
 ```
 
 To install in the Visual Studio UI, go to the Tools menu > "Manage NuGet Packages". Then search for D20Tek.Mediator, and install whichever packages you require from there.
